@@ -14,3 +14,6 @@ You can. Read the Tech Ops section of this wiki.
 
 A paper is being written over on [a sister site to this one](https://github.com/opensourcecatalysis/OPS-Paper1). The master spreadsheet for all the OPS reaction data is at http://tinyurl.com/OSCat-OPS.
 
+## Who can I contact about this project?
+
+The participants all have Github accounts here. A good place to discuss things is by starting an Issue (tab above) for which you'd need a Github account (easy to get, and non-spammy). Open source catalysis has an email address (opensourcecatalysis@gmail.com) but we try to avoid email if we can. In desperation email the founder, Matthew Todd (matthew.todd@sydney.edu.au)
