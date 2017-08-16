@@ -1,0 +1,1 @@
+This is a wiki devoted to the exploration of the oxa Pictet Spengler Reaction by the Open Source Catalysis consortium. See the FAQ section for answers to the usual questions, and the Tech Ops page for guides on how to do things.
